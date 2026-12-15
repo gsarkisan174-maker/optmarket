@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#14243a">
+  <title>ОПТМАРКЕТ — оптовые поставки</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#home"><span class="brand-mark">О</span><span><b>ОПТМАРКЕТ</b><small>Поставки для вашего бизнеса</small></span></a>
+  <nav><a href="#catalog">Каталог</a><a href="#how">Как заказать</a></nav>
+  <div class="top-actions">
+    <button class="icon-btn" id="cartOpen">Корзина <span id="cartCount">0</span></button>
+    <button class="btn btn-light" id="accountOpen">Войти</button>
+  </div>
+</header>
+<main id="home">
+  <section class="hero">
+    <div class="hero-copy">
+      <span class="eyebrow">ОПТОВЫЕ ПОСТАВКИ ДЛЯ БИЗНЕСА</span>
+      <h1>Закупки для вашего <em>магазина.</em></h1>
+      <p>Выбирайте товары, проверяйте остатки и отправляйте оптовые заказы в несколько простых шагов.</p>
+      <a class="btn btn-primary" href="#catalog">Перейти в каталог <span>→</span></a>
+      <div class="hero-note">Для магазинов и оптовых клиентов</div>
+    </div>
+    <div class="hero-panel"><div class="panel-top">ОПТМАРКЕТ <span>B2B</span></div><div class="package">ОПТ</div><strong>Поставки без лишних действий</strong><small>Каталог · Заказы · Остатки</small></div>
+  </section>
+  <section class="benefits">
+    <article><b>01</b><strong>Оптовые цены</strong><span>Стоимость и минимум заказа указаны в карточке.</span></article>
+    <article><b>02</b><strong>Понятный каталог</strong><span>Поиск, категории и актуальные остатки.</span></article>
+    <article><b>03</b><strong>Контроль заказов</strong><span>История заказов и актуальные статусы.</span></article>
+  </section>
+  <section class="catalog-section" id="catalog">
+    <div class="section-head"><div><span class="eyebrow">АССОРТИМЕНТ</span><h2>Каталог товаров</h2><p>Выберите необходимые позиции для заказа.</p></div>
+      <div class="catalog-tools"><label class="search"><span>⌕</span><input id="searchInput" placeholder="Поиск по товарам..."></label>
+      <select id="sortSelect"><option value="new">Сначала новые</option><option value="name">По названию</option><option value="price_asc">Сначала дешевле</option><option value="price_desc">Сначала дороже</option></select></div>
+    </div>
+    <div class="category-row" id="categoryRow"></div>
+    <div class="product-grid" id="productGrid"><div class="empty-state"><b>Каталог пока пуст</b><p>Владелец добавит товары и актуальные цены.</p></div></div>
+  </section>
+  <section class="how-section" id="how"><span class="eyebrow">КАК ЗАКАЗАТЬ</span><h2>Всего три шага</h2><div class="steps">
+    <article><b>01</b><strong>Зарегистрируйтесь</strong><p>Введите название магазина, телефон и пароль.</p></article>
+    <article><b>02</b><strong>Соберите заказ</strong><p>Добавьте товары в корзину с учётом минимального количества.</p></article>
+    <article><b>03</b><strong>Отправьте заявку</strong><p>Укажите телефон и адрес доставки.</p></article>
+  </div></section>
+</main>
+<footer><a class="brand" href="#home"><span class="brand-mark">О</span><span><b>ОПТМАРКЕТ</b><small>Поставки для вашего бизнеса</small></span></a><span>Оптовый магазин · B2B</span><span>© <span id="year"></span></span></footer>
+<div class="modal-backdrop" id="modalBackdrop"><section class="modal" id="mainModal"><button class="modal-close" id="modalClose" aria-label="Закрыть">×</button><div id="modalContent"></div></section></div>
+<div class="toast" id="toast"></div>
+<script src="/app.js"></script>
+</body>
+</html>
